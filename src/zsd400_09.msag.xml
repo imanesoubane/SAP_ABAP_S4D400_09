@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZSD400_09</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Meine Message class</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZSD400_09</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Flugnummer &amp;1 &amp;2 ist bereits vorhanden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZSD400_09</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Fluggesellschaft ist nicht vorhanden</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZSD400_09</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Abflug und zeilflughafen durfen nich identisch sein</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZFLIGHT09",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZFLIGHT09",
+  "sapObjectType": "ZFLIGHT09",
+  "rootNode": true
+}

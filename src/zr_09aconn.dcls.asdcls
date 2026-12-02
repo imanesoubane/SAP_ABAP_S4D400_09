@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_09ACONN'
+@MappingRole: true
+define role ZR_09ACONN {
+  grant select on ZR_09ACONN
+  where TRUE;
+}

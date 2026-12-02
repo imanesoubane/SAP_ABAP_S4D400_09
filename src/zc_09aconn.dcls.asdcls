@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_09ACONN'
+@MappingRole: true
+define role ZC_09ACONN {
+  grant select on ZC_09ACONN
+  where INHERITING CONDITIONS FROM ENTITY ZR_09ACONN REPLACING { ROOT WITH _BaseEntity };
+}
